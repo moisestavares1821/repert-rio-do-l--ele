@@ -22,6 +22,9 @@ section.content{padding-block:5rem}.examples{background:var(--paper);color:var(-
 footer{border-top:1px solid var(--line);color:var(--sub);padding:1.1rem 0;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 @media(max-width:760px){.wrap{width:calc(100% - 36px)}.grid,.offer,.cards{grid-template-columns:1fr}.grid{gap:2.25rem;min-height:0;padding-block:2.8rem 3rem;text-align:center}.lead{margin-inline:auto}.book{width:min(65vw,270px)}.strip .wrap{gap:.35rem 1rem;font-size:.9rem}.cards{gap:1rem}.card{min-height:0}section.content,.faq{padding-block:3.2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.audience-grid,.comparison-grid{display:grid;gap:1.15rem}.audience-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:52rem;margin-inline:auto}.audience article,.comparison article{padding:clamp(1.2rem,3vw,2rem);border:1px solid var(--line);border-radius:18px;background:#3b1c51}.audience article p,.comparison article p{margin-top:.55rem}.audience h3{color:var(--lime)}.comparison{background:#301740}.comparison article:last-child{background:#e8f8b9;color:var(--bg);border-color:#e8f8b9}.buy .cost-per-line{margin:-.65rem 0 1.25rem;font-size:1rem}.buy .cost-per-line strong{color:var(--lime)}
+@media(max-width:760px){.audience-grid,.comparison-grid{grid-template-columns:1fr}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -69,6 +72,25 @@ src="https://www.facebook.com/tr?id=1535371071985012&amp;ev=PageView&amp;noscrip
     </div>
   </div>
 </section>
+<section class="content audience" id="pra-quem">
+  <div class="wrap">
+    <div class="section-head"><h2>Pra quem é o repertório?</h2></div>
+    <div class="audience-grid">
+      <article><h3>Pra turma da pelada</h3><p>Quando o jogo termina e a resenha começa, já tem frase pra soltar no banco.</p></article>
+      <article><h3>Pra roda do churrasco</h3><p>Pra pegar aquele amigo que jura que nunca cai numa frase de duplo sentido.</p></article>
+      <article><h3>Pro grupo e pro barzinho</h3><p>Pra quem já enche o grupo de figurinha e pra quem fica só lendo até aparecer a deixa certa.</p></article>
+    </div>
+  </div>
+</section>
+<section class="content comparison" id="antes-e-depois">
+  <div class="wrap">
+    <div class="section-head"><h2>Antes e depois na mesma roda</h2></div>
+    <div class="comparison-grid">
+      <article><h3>Antes</h3><p>O amigo fala uma coisa que dá brecha, você pensa na resposta… e lembra da frase perfeita quando já tá indo embora.</p></article>
+      <article><h3>Com o repertório</h3><p>Tu solta a primeira e fica só olhando. O amigo tenta achar uma saída, mas a turma já entendeu a maldade e caiu na risada.</p></article>
+    </div>
+  </div>
+</section>
 <section class="content" id="oferta">
   <div class="wrap offer">
     <div><h2>Tenha sempre mais uma na manga.</h2><p>Escolhe a piada que encaixa no papo, solta de cara séria e espera o primeiro “lá ele!”.</p>
@@ -83,6 +105,7 @@ src="https://www.facebook.com/tr?id=1535371071985012&amp;ev=PageView&amp;noscrip
         <li><strong>Um único PDF</strong> pra consultar no celular, no tablet ou no computador.</li>
       </ul>
       <p class="price"><span>Por apenas</span>R$ 10,90</p>
+      <p class="cost-per-line">As 100 frases saem por cerca de <strong>11 centavos cada</strong>.</p>
       <a class="btn" href="https://pay.wiapy.com/6b17bc9323250c167c5f9d2c">Quero meu repertório</a>
     </div>
   </div>
